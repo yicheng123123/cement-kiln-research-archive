@@ -1,0 +1,31 @@
+metric,split,value,unit,n,version,limitation
+Persistence_MAE,validation,7.784954822996569,°C,44606.0,M3 strict causal,
+Persistence_RMSE,validation,19.223617119837023,°C,44606.0,M3 strict causal,
+Persistence_R2,validation,0.5411304895659479,score,44606.0,M3 strict causal,
+Persistence_bias,validation,0.0077820179621534,°C,44606.0,M3 strict causal,
+Persistence_MAE,historical_test,7.11153705686325,°C,25837.0,M3 strict causal,
+Persistence_RMSE,historical_test,9.19626731684188,°C,25837.0,M3 strict causal,
+Persistence_R2,historical_test,0.6740328549585892,score,25837.0,M3 strict causal,
+Persistence_bias,historical_test,0.0229985201562849,°C,25837.0,M3 strict causal,
+M3_strict_causal_MAE,validation,6.545889611173967,°C,44606.0,M3 strict causal,
+M3_strict_causal_RMSE,validation,12.20886488546064,°C,44606.0,M3 strict causal,
+M3_strict_causal_R2,validation,0.8149157084352666,score,44606.0,M3 strict causal,
+M3_strict_causal_bias,validation,-0.1073655040226,°C,44606.0,M3 strict causal,
+M3_strict_causal_MAE,historical_test,5.537313317955211,°C,25837.0,M3 strict causal,
+M3_strict_causal_RMSE,historical_test,7.213039342262285,°C,25837.0,M3 strict causal,
+M3_strict_causal_R2,historical_test,0.7994663507520307,score,25837.0,M3 strict causal,
+M3_strict_causal_bias,historical_test,0.0487368412776646,°C,25837.0,M3 strict causal,
+Chapter3_67_replay_MAE,validation,6.734942609133993,°C,44606.0,M3 strict causal,
+Chapter3_67_replay_RMSE,validation,12.277725538600729,°C,44606.0,M3 strict causal,
+Chapter3_67_replay_R2,validation,0.8128219892107534,score,44606.0,M3 strict causal,
+Chapter3_67_replay_bias,validation,0.184955818817317,°C,44606.0,M3 strict causal,
+Chapter3_67_replay_MAE,historical_test,5.72967933615567,°C,25837.0,M3 strict causal,
+Chapter3_67_replay_RMSE,historical_test,7.472832108913613,°C,25837.0,M3 strict causal,
+Chapter3_67_replay_R2,historical_test,0.784760930766467,score,25837.0,M3 strict causal,
+Chapter3_67_replay_bias,historical_test,0.3385264092944593,°C,25837.0,M3 strict causal,
+Exp2_F3_193_MAE,validation,6.5686,°C,44606.0,Exp2 F3 earlier preprocessing,Different preprocessing from strict causal M3.
+Exp2_F3_193_RMSE,validation,12.1301,°C,44606.0,Exp2 F3 earlier preprocessing,Different preprocessing from strict causal M3.
+Exp2_F3_193_R2,validation,0.8173,score,44606.0,Exp2 F3 earlier preprocessing,Different preprocessing from strict causal M3.
+Exp2_F3_193_MAE,historical_test,5.5797,°C,25837.0,Exp2 F3 earlier preprocessing,Different preprocessing from strict causal M3.
+Exp2_F3_193_RMSE,historical_test,7.4172,°C,25837.0,Exp2 F3 earlier preprocessing,Different preprocessing from strict causal M3.
+Exp2_F3_193_R2,historical_test,0.788,score,25837.0,Exp2 F3 earlier preprocessing,Different preprocessing from strict causal M3.
